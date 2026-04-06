@@ -1,0 +1,9 @@
+<svg width="92" height="92" viewBox="0 0 92 92" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Free-L logo">
+  <rect width="92" height="92" fill="none"/>
+  <g fill="#bb479a">
+    <text x="8" y="56" font-family="Inter, Arial, sans-serif" font-size="22" font-weight="800">free-</text>
+    <circle cx="67" cy="26" r="3.2"/>
+    <path d="M64 31 C66 29, 69 29, 70 32 L69 33 C68 31.5, 66.5 31.5, 65.2 33 Z"/>
+    <path d="M66 34 C69 36, 70 41, 69 47 C68.5 50, 68 56, 68 62 C68 65, 69.5 66, 72 66 L72 69 L63 69 L63 66 C64.5 66, 65 65.2, 65 62 L65 46 C65 41, 64.8 37, 62 33.8 Z"/>
+  </g>
+</svg>
